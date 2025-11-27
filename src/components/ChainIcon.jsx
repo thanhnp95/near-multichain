@@ -11,6 +11,7 @@ import polImg from "../assets/crypto/pol.png";
 import solImg from "../assets/crypto/sol.png";
 import suiImg from "../assets/crypto/sui.png";
 import xrpImg from "../assets/crypto/xrp.png";
+import dcrImg from "../assets/crypto/dcr.png";
 
 const iconMapping = {
   aptos: aptImg,
@@ -24,6 +25,7 @@ const iconMapping = {
   solana: solImg,
   sui: suiImg,
   xrp: xrpImg,
+  decred: dcrImg,
 };
 
 const ChainIcon = ({ iconSlug, alt }) => {

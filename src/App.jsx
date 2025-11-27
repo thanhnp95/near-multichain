@@ -11,6 +11,7 @@ import { SolanaView } from "./components/Solana";
 import { SuiView } from "./components/Sui";
 import { AptosView } from "./components/Aptos";
 import { XRPView } from "./components/XRP";
+import { DecredView } from "./components/Decred";
 import { CHAIN_ICONS, MPC_CONTRACT, NetworksEVM } from "./config";
 import { useWalletSelector } from "@near-wallet-selector/react-hook";
 
@@ -20,6 +21,7 @@ const otherChains = [
   { value: "SUI", label: "Sui", component: SuiView },
   { value: "APT", label: "Aptos", component: AptosView },
   { value: "XRP", label: "XRP", component: XRPView },
+  { value: "DCR", label: "DCR", component: DecredView },
 ];
 
 function App() {

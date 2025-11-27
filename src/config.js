@@ -109,4 +109,5 @@ export const CHAIN_ICONS = {
   SUI: "sui",
   APT: "aptos",
   XRP: "xrp",
+  DCR: "decred",
 };

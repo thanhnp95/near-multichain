@@ -5,5 +5,14 @@ import { nodePolyfills } from 'vite-plugin-node-polyfills'
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react(), nodePolyfills()],
-  base: 'https://near-examples.github.io/near-multichain/'
+  base: 'https://near-examples.github.io/near-multichain/',
+  resolve: {
+    preserveSymlinks: true,
+  },
+  optimizeDeps: {
+    exclude: ["decred-wasm"]
+  },
+  ssr: {
+    noExternal: ["decred-wasm"]
+  }
 })
